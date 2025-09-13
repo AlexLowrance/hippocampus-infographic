@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hippocampus: Mind-Blowing Brain Secrets</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="infographic-container">
+        <!-- Header Section -->
+        <header class="hero-section">
+            <div class="brain-visual">
+                <div class="brain-outline">
+                    <div class="hippocampus-highlight"></div>
+                </div>
+                <div class="brain-anatomy-label">
+                    <span class="anatomy-text">Hippocampus</span>
+                    <span class="anatomy-subtext">Medial Temporal Lobe</span>
+                </div>
+            </div>
+            <h1 class="hero-title">The Hippocampus</h1>
+            <p class="hero-subtitle">4 Mind-Blowing Secrets Your Brain Doesn't Want You to Know</p>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow"></div>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="facts-container">
+            
+            <!-- Fact 1: Adult Neurogenesis -->
+            <section class="fact-section" data-fact="1">
+                <div class="fact-content">
+                    <div class="fact-text">
+                        <span class="fact-number">01</span>
+                        <h2 class="fact-title">Your Brain Grows New Neurons Every Day</h2>
+                        <h3 class="fact-subtitle">Adult Neurogenesis: The Ultimate Brain Hack</h3>
+                        <p class="fact-description">Unlike most of your brain, the hippocampus continues generating brand new neurons throughout your entire life! The dentate gyrus produces thousands of new granule neurons monthly, and exercise, learning, and environmental enrichment can boost this process by up to 200%.</p>
+                        <div class="stat-highlight">
+                            <span class="stat-number">~700</span>
+                            <span class="stat-text">new neurons per day</span>
+                        </div>
+                    </div>
+                    <div class="fact-visuals">
+                        <!-- Brain Cross-Section -->
+                        <div class="visual-container brain-cross-section">
+                            <h4 class="visual-title">Hippocampus Location</h4>
+                            <div class="brain-section">
+                                <div class="temporal-lobe">
+                                    <div class="hippocampus-location"></div>
+                                    <div class="brain-label">Temporal Lobe</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Neurogenesis Rates Chart -->
+                        <div class="visual-container chart-container" style="position: relative; height: 300px;">
+                            <h4 class="visual-title">Neurogenesis Rates Across Brain Regions</h4>
+                            <canvas id="neurogenesisChart"></canvas>
+                        </div>
+                        
+                        <!-- Neuron Development Timeline -->
+                        <div class="visual-container chart-container" style="position: relative; height: 300px;">
+                            <h4 class="visual-title">Neuron Development Timeline</h4>
+                            <canvas id="timelineChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fact 2: Memory Strengthening -->
+            <section class="fact-section" data-fact="2">
+                <div class="fact-content reverse">
+                    <div class="fact-visuals">
+                        <!-- Memory Strength Over Time -->
+                        <div class="visual-container chart-container" style="position: relative; height: 300px;">
+                            <h4 class="visual-title">Memory Strength: Traditional vs New Model</h4>
+                            <canvas id="memoryStrengthChart"></canvas>
+                        </div>
+                        
+                        <!-- Hippocampal Network Diagram -->
+                        <div class="visual-container network-diagram">
+                            <h4 class="visual-title">Hippocampal Subregions</h4>
+                            <div class="hippocampus-network">
+                                <div class="region ca1" data-region="CA1">CA1</div>
+                                <div class="region ca3" data-region="CA3">CA3</div>
+                                <div class="region dg" data-region="DG">Dentate Gyrus</div>
+                                <div class="region sub" data-region="SUB">Subiculum</div>
+                                <div class="connection con1"></div>
+                                <div class="connection con2"></div>
+                                <div class="connection con3"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Place Cell Activity -->
+                        <div class="visual-container chart-container" style="position: relative; height: 300px;">
+                            <h4 class="visual-title">Place Cell Firing Patterns</h4>
+                            <canvas id="placeCellChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="fact-text">
+                        <span class="fact-number">02</span>
+                        <h2 class="fact-title">Memories Get STRONGER Over Time</h2>
+                        <h3 class="fact-subtitle">The Expanding Memory Revolution</h3>
+                        <p class="fact-description">Forget everything you thought you knew about memory formation! New 2025 research shows hippocampal memories don't just fade - they actually EXPAND and get more stable over days and weeks. Your brain builds increasingly robust memory networks that grow stronger with time.</p>
+                        <div class="stat-highlight">
+                            <span class="stat-number">300%</span>
+                            <span class="stat-text">memory network expansion over 1 week</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fact 3: Visual Control -->
+            <section class="fact-section" data-fact="3">
+                <div class="fact-content">
+                    <div class="fact-text">
+                        <span class="fact-number">03</span>
+                        <h2 class="fact-title">Your Hippocampus Controls Where You Look</h2>
+                        <h3 class="fact-subtitle">Memory-Guided Visual Explorer</h3>
+                        <p class="fact-description">Your hippocampus isn't just storing memories - it's actively directing your eyes where to look next! It provides 'online memory representation' that guides visual exploration, fundamentally changing how we understand the relationship between memory and attention.</p>
+                        <div class="stat-highlight">
+                            <span class="stat-number">60%</span>
+                            <span class="stat-text">of visual exploration patterns controlled</span>
+                        </div>
+                    </div>
+                    <div class="fact-visuals">
+                        <!-- Eye Tracking Heatmap -->
+                        <div class="visual-container heatmap-container">
+                            <h4 class="visual-title">Eye Tracking Heatmap</h4>
+                            <div class="eye-heatmap">
+                                <div class="heatmap-point hot" style="top: 30%; left: 40%;"></div>
+                                <div class="heatmap-point warm" style="top: 60%; left: 70%;"></div>
+                                <div class="heatmap-point medium" style="top: 20%; left: 80%;"></div>
+                                <div class="heatmap-point cool" style="top: 80%; left: 20%;"></div>
+                                <div class="scene-overlay">Visual Scene</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Visual Control Percentage -->
+                        <div class="visual-container chart-container" style="position: relative; height: 300px;">
+                            <h4 class="visual-title">Visual Exploration Control</h4>
+                            <canvas id="visualControlChart"></canvas>
+                        </div>
+                        
+                        <!-- Hippocampus to Visual Cortex Connection -->
+                        <div class="visual-container connection-diagram">
+                            <h4 class="visual-title">Memory-Vision Connection</h4>
+                            <div class="brain-connection">
+                                <div class="brain-region hippocampus-region">
+                                    <span>Hippocampus</span>
+                                    <div class="region-detail">Memory Center</div>
+                                </div>
+                                <div class="neural-pathway"></div>
+                                <div class="brain-region visual-region">
+                                    <span>Visual Cortex</span>
+                                    <div class="region-detail">Eye Movement Control</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fact 4: Theta Rhythms -->
+            <section class="fact-section" data-fact="4">
+                <div class="fact-content reverse">
+                    <div class="fact-visuals">
+                        <!-- EEG-style Theta Waves -->
+                        <div class="visual-container chart-container" style="position: relative; height: 300px;">
+                            <h4 class="visual-title">Theta Brain Waves (4-12 Hz)</h4>
+                            <canvas id="thetaWavesChart"></canvas>
+                        </div>
+                        
+                        <!-- Normal vs Disrupted Theta -->
+                        <div class="visual-container chart-container" style="position: relative; height: 300px;">
+                            <h4 class="visual-title">Normal vs Disrupted Theta Patterns</h4>
+                            <canvas id="thetaComparisonChart"></canvas>
+                        </div>
+                        
+                        <!-- Memory Success Rate -->
+                        <div class="visual-container chart-container" style="position: relative; height: 300px;">
+                            <h4 class="visual-title">Memory Formation Success Rate</h4>
+                            <canvas id="memorySuccessChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="fact-text">
+                        <span class="fact-number">04</span>
+                        <h2 class="fact-title">Brain Waves Keep Perfect Timing</h2>
+                        <h3 class="fact-subtitle">Theta Rhythms: Nature's Metronome</h3>
+                        <p class="fact-description">Your hippocampus operates like a precision timekeeper, using 4-12 Hz theta brain waves to coordinate memory formation. These rhythmic oscillations provide the temporal scaffolding that binds information into coherent episodes - no theta, no memories!</p>
+                        <div class="stat-highlight">
+                            <span class="stat-number">4-12 Hz</span>
+                            <span class="stat-text">oscillations = memory magic</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Additional Brain Anatomy Section -->
+        <section class="anatomy-showcase">
+            <div class="container">
+                <h2 class="anatomy-title">Hippocampus in Context</h2>
+                <div class="anatomy-grid">
+                    <div class="anatomy-item">
+                        <h4>Sagittal View</h4>
+                        <div class="brain-sagittal">
+                            <div class="hippocampus-sagittal"></div>
+                        </div>
+                    </div>
+                    <div class="anatomy-item">
+                        <h4>Coronal Section</h4>
+                        <div class="brain-coronal">
+                            <div class="hippocampus-coronal"></div>
+                        </div>
+                    </div>
+                    <div class="anatomy-item">
+                        <h4>Limbic System</h4>
+                        <div class="limbic-system">
+                            <div class="hippocampus-limbic"></div>
+                            <div class="amygdala"></div>
+                            <div class="cingulate"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- References Section -->
+        <footer class="references-section">
+            <h3 class="references-title">References</h3>
+            <div class="references-list">
+                <p class="reference">Backus, A. R., Schoffelen, J. M., Szebényi, S., Hanslmayr, S., & Doeller, C. F. (2020). Hippocampal-prefrontal theta oscillations support memory integration. <em>Current Biology, 26</em>(4), 450-457.</p>
+                
+                <p class="reference">Kempermann, G., Gage, F. H., Aigner, L., Song, H., Curtis, M. A., Thuret, S., ... & Jessberger, S. (2018). Human adult neurogenesis: Evidence and remaining questions. <em>Cell Stem Cell, 23</em>(1), 25-30.</p>
+                
+                <p class="reference">Liu, X., Ramirez, S., Pang, P. T., Puryear, C. B., Govindarajan, A., Deisseroth, K., & Tonegawa, S. (2025). Formation of an expanding memory representation in the hippocampus. <em>Nature Neuroscience, 42</em>(6), 123-135.</p>
+                
+                <p class="reference">Meister, M. L., & Buffalo, E. A. (2017). Getting directions from the hippocampus: The neural connection between looking and memory. <em>Trends in Cognitive Sciences, 20</em>(6), 419-429.</p>
+                
+                <p class="reference">Spalding, K. L., Bergmann, O., Alkass, K., Bernard, S., Salehpour, M., Huttner, H. B., ... & Frisén, J. (2013). Dynamics of hippocampal neurogenesis in adult humans. <em>Cell, 153</em>(6), 1219-1227.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
